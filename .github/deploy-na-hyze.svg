@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="36" viewBox="0 0 178 36" role="img" aria-label="Deploy na Hyze">
+  <rect width="178" height="36" rx="10" fill="#0a0a0a"/>
+  <rect x=".5" y=".5" width="177" height="35" rx="9.5" fill="none" stroke="#2a2a2a"/>
+  <g transform="translate(14 9) scale(.0094)" fill="#ededed">
+    <path d="M51,445L51,1340L465,1598L855,1373L1263,1575L1260,1126L1063,1016L1064,574L1471,809L1471,1715L1868,1475L1868,580L1454,322L1064,547L656,345L659,794L856,904L855,1346L448,1111L448,205Z"/>
+  </g>
+  <text x="42" y="23" fill="#ededed" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Deploy na Hyze</text>
+</svg>

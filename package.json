@@ -1,0 +1,20 @@
+{
+  "name": "bot-ticket-discord",
+  "version": "1.0.0",
+  "description": "Bot de tickets para Discord em português: threads privadas, transcrição em HTML, avaliação e estatísticas da equipe.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "pg": "^8.23.1"
+  },
+  "keywords": ["discord", "bot", "ticket", "tickets", "suporte", "discord.js", "pt-br"],
+  "license": "MIT"
+}
